@@ -31,6 +31,23 @@ A personal website I developed during high school to raise awareness about teach
 
 [Project Documentation](https://github.com/CarolinaCarchi/Better-Teaching-Minds-for-Tomorrow) | [Visit Live Website](https://carolinacarchi.github.io/Better-Teaching-Minds-for-Tomorrow/)
 
+
+### 🌱 [Solis Machina](https://github.com/CarolinaCarchi/Solis-Machina)
+
+*Plant a Tree, Grow a Future!*
+
+A Lorax-inspired, solarpunk robotics prototype developed
+during my senior year of high school through Girls Who
+Code at UIC. Inspired by reforestation in Ecuador, this
+project explores the potential of robotics for
+environmental conservation and biodiversity restoration.
+
+**Technologies:** Arduino UNO, Autodesk Tinkercad,
+Embedded Systems, Circuit Simulation, Robotics
+
+[Project Documentation](https://github.com/CarolinaCarchi/Solis-Machina)
+
+
 ## Let's Connect
 
 Feel free to explore my work and reach out to discuss research, education, technology, and opportunities for collaboration.
