@@ -28,8 +28,8 @@ A personal website I developed during high school to raise awareness about teach
 
 **Technologies:** HTML, CSS, Replit, GitHub Pages
 
-[Project Documentation](https://github.com/CarolinaCarchi/Better-Teaching-Minds-for-Tomorrow)
 
+[Project Documentation](https://github.com/CarolinaCarchi/Better-Teaching-Minds-for-Tomorrow) | [Visit Live Website](https://carolinacarchi.github.io/Better-Teaching-Minds-for-Tomorrow/)
 
 ## Let's Connect
 
