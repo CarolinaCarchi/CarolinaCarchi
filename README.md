@@ -1,3 +1,4 @@
+![Carolina Carchi - Portfolio Banner](GitHub%20Portfolio%20Banner.png)
 
 # Hola, I'm Carolina! 🌱
 
