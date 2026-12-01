@@ -21,7 +21,15 @@ Outside of computing, I'm an environmentalist involved in biodiversity restorati
 
 ## Selected Projects
 
-<!-- We will add your two projects here. -->
+
+### 🍎 [Better Teaching Minds for Tomorrow](https://github.com/CarolinaCarchi/Better-Teaching-Minds-for-Tomorrow)
+
+A personal website I developed during high school to raise awareness about teacher burnout, amplify educators' perspectives, and explore how we can better support those who teach.
+
+**Technologies:** HTML, CSS, Replit, GitHub Pages
+
+[Project Documentation](https://github.com/CarolinaCarchi/Better-Teaching-Minds-for-Tomorrow)
+
 
 ## Let's Connect
 
