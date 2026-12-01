@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**CarolinaCarchi/CarolinaCarchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, I'm Carolina! 🌱
 
-Here are some ideas to get you started:
+**Computer Science @ UIC | AI/ML Research | Education & Public-Interest Technology**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I grew up in Chicago's West Humboldt Park neighborhood, where my experiences with educational inequity led me toward student advocacy and education policy. I served as an Honorary Student Board Member for the Chicago Board of Education, representing over 300,000 Chicago Public Schools students.
+
+Today, I'm a Computer Science student at the University of Illinois Chicago. Through research and internships at the UIC College of Medicine, VIVES, and ThinkCERCA, I've explored how artificial intelligence, machine learning, and data analysis can address challenges in healthcare and education.
+
+Outside of computing, I'm an environmentalist involved in biodiversity restoration. My goal is to bring together technology, education, and research to help build a more equitable and sustainable future.
+
+## Technical Toolkit
+
+- **Programming:** Python, C++
+- **AI & Data:** Machine learning, data analysis, human-in-the-loop workflows
+- **Embedded Systems:** Arduino, robotics
+- **Development Tools:** Git, GitHub
+
+## Selected Projects
+
+<!-- We will add your two projects here. -->
+
+## Let's Connect
+
+Feel free to explore my work and reach out to discuss research, education, technology, and opportunities for collaboration.
+
+---
+
+*"Education is an act of love and thus an act of courage."* — Paulo Freire
